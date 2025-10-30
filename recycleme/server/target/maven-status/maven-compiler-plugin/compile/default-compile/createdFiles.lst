@@ -1,0 +1,12 @@
+com/example/quiz/model/Visitable.class
+com/example/db/PortalConnection.class
+com/example/server/ServerRunnable.class
+com/example/quiz/model/Question.class
+com/example/server/ItemListHandler.class
+com/example/quiz/model/ItemList.class
+com/example/server/ImageHandler.class
+com/example/server/SocketServer.class
+com/example/quiz/model/Visitor.class
+com/example/quiz/model/Answer.class
+com/example/quiz/model/Item.class
+com/example/server/ClientHandler.class
